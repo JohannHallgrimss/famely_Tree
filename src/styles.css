@@ -483,6 +483,73 @@ a {
   gap: 1rem;
 }
 
+.story-song {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  border: 1px solid rgba(142, 197, 255, 0.24);
+  border-radius: 20px;
+  background:
+    linear-gradient(135deg, rgba(142, 197, 255, 0.16), rgba(255, 255, 255, 0.06)),
+    rgba(17, 29, 49, 0.72);
+}
+
+.story-song__copy h3 {
+  margin: 0.2rem 0 0.35rem;
+  font-size: 1.35rem;
+}
+
+.story-song__copy p:last-child {
+  max-width: 650px;
+  margin: 0;
+  color: #d7e6f8;
+  line-height: 1.55;
+}
+
+.story-song__link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 235px;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(142, 197, 255, 0.38);
+  border-radius: 16px;
+  color: #fff;
+  background: rgba(9, 19, 34, 0.62);
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.story-song__link:hover {
+  transform: translateY(-2px);
+  border-color: #8ec5ff;
+  background: rgba(142, 197, 255, 0.16);
+}
+
+.story-song__link span:last-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.story-song__link small {
+  margin-top: 0.15rem;
+  color: #b9cbe2;
+}
+
+.story-song__icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  border-radius: 50%;
+  color: #10203a;
+  background: #8ec5ff;
+  font-size: 1.25rem;
+}
+
 .story-intro h2 {
   margin: 0.2rem 0 0.4rem;
   font-size: 1.8rem;
@@ -814,7 +881,16 @@ a {
   .portrait-badge {
     display:none;
   }
-  
+
+  .story-song {
+    grid-template-columns: 1fr;
+  }
+
+  .story-song__link {
+    min-width: 0;
+    width: 100%;
+  }
+
   .story-grid {
     grid-template-columns: 1fr;
   }
